@@ -1,0 +1,15 @@
+C:/Users/Bhuvan/Desktop/APB_SPI_PROJECT/RTL/apb_slave_interface.v {1 {vlog -work work -stats=none C:/Users/Bhuvan/Desktop/APB_SPI_PROJECT/RTL/apb_slave_interface.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module apb_slave_interface
+
+Top level modules:
+	apb_slave_interface
+
+} {} {}} C:/Users/Bhuvan/Desktop/APB_SPI_PROJECT/TB/apb_slave_interface_tb.v {1 {vlog -work work -stats=none C:/Users/Bhuvan/Desktop/APB_SPI_PROJECT/TB/apb_slave_interface_tb.v
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module apb_slave_interface_tb
+
+Top level modules:
+	apb_slave_interface_tb
+
+} {} {}}
